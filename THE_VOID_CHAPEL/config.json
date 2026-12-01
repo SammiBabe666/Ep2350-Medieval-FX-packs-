@@ -1,0 +1,228 @@
+{
+  "name": "THE VOID CHAPEL",
+  "samples": [
+    {
+      "file": "1.wav",
+      "playmode": "startstop",
+      "pos": 0
+    },
+    {
+      "file": "2.wav",
+      "playmode": "hold",
+      "pos": 1
+    },
+    {
+      "file": "3.wav",
+      "playmode": "oneshot",
+      "pos": 2
+    },
+    {
+      "file": "4.wav",
+      "playmode": "oneshot",
+      "pos": 3
+    }
+  ],
+  "presets": [
+    {
+      "pos": 0,
+      "name": "THE STATIC ORACLE",
+      "comment": "thin radio band -> drive -> flickering lowpass -> samples -> dark room. handle goes from a near-clean whisper to a fully blown-out transmission. shake = distortion snaps fully wet. lfo = random static flutter in the top end",
+      "list": [
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.12
+        },
+        {
+          "effect": "DIST",
+          "amount": 3.0,
+          "lowpass-cutoff": 0.5,
+          "highpass-cutoff": 0.15,
+          "mix": 0.6
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.6
+        },
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "REVERB",
+          "dry-level": 0.9,
+          "wet-level": 0.3,
+          "time": 0.7
+        }
+      ],
+      "handle": {
+        "row": 1,
+        "param": "amount",
+        "depth": 27.0
+      },
+      "shake": {
+        "row": 1,
+        "param": "mix",
+        "depth": 0.4
+      },
+      "lfo": {
+        "row": 2,
+        "param": "cutoff",
+        "depth": 0.08,
+        "shape": "random",
+        "speed": 3.0,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 1,
+      "name": "THE DROWNED SIGNAL",
+      "comment": "samples in -> underwater lowpass -> long dark wobbling echo -> reverb. handle raises feedback so each word takes longer to sink. shake = the delay time collapses, warping the echoes into an unstable smear. lfo = slow tape wow on the echo",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.4
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.95,
+          "lowpass-cutoff": 0.3,
+          "highpass-cutoff": 0.1,
+          "wet-level": 0.55,
+          "dry-level": 1.0,
+          "echo": 0.45,
+          "cross-feed": 0.75,
+          "balance": 0.5
+        },
+        {
+          "effect": "REVERB",
+          "dry-level": 1.0,
+          "wet-level": 0.35,
+          "time": 0.8
+        }
+      ],
+      "handle": {
+        "row": 2,
+        "param": "echo",
+        "depth": 0.43
+      },
+      "shake": {
+        "row": 2,
+        "param": "time",
+        "depth": -0.5
+      },
+      "lfo": {
+        "row": 2,
+        "param": "time",
+        "depth": 0.03,
+        "shape": "sine",
+        "speed": 0.4,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 2,
+      "name": "WITCH BLOOD",
+      "comment": "slowed-down double -> samples join -> 30 Hz ring growl -> drive -> chopped lowpass. handle pours in the ring-mod gore. shake = the ring jumps up into an electronic shriek (louder the further the handle is pushed). lfo = square-wave filter chop",
+      "list": [
+        {
+          "effect": "HARMONY",
+          "pitch": 0.6,
+          "dry-level": 0.25
+        },
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "RING",
+          "frequency": 30.0,
+          "mix": 0.15
+        },
+        {
+          "effect": "DIST",
+          "amount": 9.0,
+          "lowpass-cutoff": 0.42,
+          "highpass-cutoff": 0.12,
+          "mix": 0.5
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.55
+        }
+      ],
+      "handle": {
+        "row": 2,
+        "param": "mix",
+        "depth": 0.6
+      },
+      "shake": {
+        "row": 2,
+        "param": "frequency",
+        "depth": 900.0
+      },
+      "lfo": {
+        "row": 4,
+        "param": "cutoff",
+        "depth": 0.18,
+        "shape": "square",
+        "speed": 4.0,
+        "phase": 0
+      }
+    },
+    {
+      "pos": 3,
+      "name": "THE GREAT BELOW",
+      "comment": "samples in -> frequency shifter -> wandering ring mod -> tiny metallic cross-fed echo -> endless reverb. handle drags everything down through inharmonic space until it stops sounding like a voice. shake = the short echo surges toward a resonant howl. lfo = the ring frequency wanders at random",
+      "list": [
+        {
+          "effect": "SAMPLE"
+        },
+        {
+          "effect": "SSB",
+          "frequency": -40.0
+        },
+        {
+          "effect": "RING",
+          "frequency": 110.0,
+          "mix": 0.3
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.08,
+          "lowpass-cutoff": 0.45,
+          "highpass-cutoff": 0.2,
+          "wet-level": 0.45,
+          "dry-level": 1.0,
+          "echo": 0.5,
+          "cross-feed": 0.9,
+          "balance": 0.5
+        },
+        {
+          "effect": "REVERB",
+          "dry-level": 0.8,
+          "wet-level": 0.5,
+          "time": 0.95
+        }
+      ],
+      "handle": {
+        "row": 1,
+        "param": "frequency",
+        "depth": -400.0
+      },
+      "shake": {
+        "row": 3,
+        "param": "echo",
+        "depth": 0.38
+      },
+      "lfo": {
+        "row": 2,
+        "param": "frequency",
+        "depth": 80.0,
+        "shape": "random",
+        "speed": 2.0,
+        "phase": 0
+      }
+    }
+  ]
+}
