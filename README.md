@@ -7,6 +7,8 @@ Two original effect + sample packs for the Teenage Engineering **EP–2350 FX‑
 | **I. The Bell Tower** | Gothic cathedrals, iron bells, a choir beneath the floor, a dungeon | [`THE_BELL_TOWER/`](THE_BELL_TOWER/) |
 | **II. The Void Chapel** | Witch house, occult radio, drowned echoes, something talking from below reality | [`THE_VOID_CHAPEL/`](THE_VOID_CHAPEL/) |
 
+> **Sound ownership:** I do not own the sounds in this repo. All eight samples come from the Teenage Engineering **EP–1320 Medieval**, and the rights belong to Teenage Engineering. They're shared here free, for non‑commercial use with the FX‑MIC, and are not for resale. If you're a rights holder and want them removed, open an issue and I'll take them down. The effect presets (`config.json`) are my own work.
+
 Each pack is a complete, independent set of four effects (orange button) and four samples (white button). See [What the samples play](#what-the-samples-play-white-button) below. Install one at a time. Each pack folder's README explains every preset.
 
 ---
@@ -40,7 +42,7 @@ If the mic won't start after a bad edit, hold the **white and grey buttons** whi
 
 ## What the samples play (white button)
 
-Press the **white button** to pick a sample, then the **grey button** to play it. All samples come from the EP–1320.
+Press the **white button** to pick a sample, then the **grey button** to play it. All samples come from the EP–1320, and I don't own them (see the note at the top).
 
 - **oneshot:** plays once, all the way through.
 - **hold:** plays while you hold the grey button.
@@ -92,3 +94,7 @@ Check edits with `python3 tools/validate.py THE_BELL_TOWER/config.json`.
 - `tools/make_samples.py` rebuilds the slot WAVs from the original EP–1320 files: mono, 16‑bit, 32 kHz, peak −3 dBFS, with short fades so nothing clicks, and crossfaded loops on the startstop drones.
 
 Reference: [EP‑2350 guide](https://teenage.engineering/guides/ep-2350) · [EP‑1320 guide](https://teenage.engineering/guides/ep-1320)
+
+## Sound credits
+
+All samples are from the Teenage Engineering EP–1320 Medieval. I do not own them, and all rights belong to Teenage Engineering. They're included for non‑commercial use only.

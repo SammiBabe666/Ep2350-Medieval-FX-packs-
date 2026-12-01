@@ -39,6 +39,8 @@ The most experimental preset. A frequency shifter breaks harmonic relationships,
 
 ## Samples (from the EP–1320)
 
+*I do not own these sounds. They're from the Teenage Engineering EP–1320, and all rights belong to Teenage Engineering. They're shared here for non‑commercial use only.*
+
 All are mono, 16‑bit, 32 kHz, with peaks normalized to −3 dBFS. The four total **748 KB**.
 
 | Slot | File | Source | Length | Mode | Role |
