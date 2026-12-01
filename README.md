@@ -1,5 +1,7 @@
 # EP–2350 FX‑MIC: The Medieval FX Collection
 
+📖 **[Open the illustrated guide](https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/)**: install steps, controls, every preset, and a player for all 8 samples.
+
 Two original effect + sample packs for the Teenage Engineering **EP–2350 FX‑MIC**, inspired by the medieval **EP–1320** and built from its sounds.
 
 | Pack | Identity | Folder |
