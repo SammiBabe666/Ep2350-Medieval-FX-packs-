@@ -1,0 +1,54 @@
+{
+  "pos": 3,
+  "name": "THE GREAT BELOW",
+  "comment": "samples in -> frequency shifter -> wandering ring mod -> tiny metallic cross-fed echo -> endless reverb. handle drags everything down through inharmonic space until it stops sounding like a voice. shake = the short echo surges toward a resonant howl. lfo = the ring frequency wanders at random",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "SSB",
+      "frequency": -40.0
+    },
+    {
+      "effect": "RING",
+      "frequency": 110.0,
+      "mix": 0.3
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.08,
+      "lowpass-cutoff": 0.45,
+      "highpass-cutoff": 0.2,
+      "wet-level": 0.45,
+      "dry-level": 1.0,
+      "echo": 0.5,
+      "cross-feed": 0.9,
+      "balance": 0.5
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 0.8,
+      "wet-level": 0.5,
+      "time": 0.95
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "frequency",
+    "depth": -400.0
+  },
+  "shake": {
+    "row": 3,
+    "param": "echo",
+    "depth": 0.38
+  },
+  "lfo": {
+    "row": 2,
+    "param": "frequency",
+    "depth": 80.0,
+    "shape": "random",
+    "speed": 2.0,
+    "phase": 0
+  }
+}

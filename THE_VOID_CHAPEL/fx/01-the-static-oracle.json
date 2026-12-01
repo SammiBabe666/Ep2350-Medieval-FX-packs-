@@ -1,0 +1,49 @@
+{
+  "pos": 0,
+  "name": "THE STATIC ORACLE",
+  "comment": "thin radio band -> drive -> flickering lowpass -> samples -> dark room. handle goes from a near-clean whisper to a fully blown-out transmission. shake = distortion snaps fully wet. lfo = random static flutter in the top end",
+  "list": [
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.12
+    },
+    {
+      "effect": "DIST",
+      "amount": 3.0,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.15,
+      "mix": 0.6
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.6
+    },
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 0.9,
+      "wet-level": 0.3,
+      "time": 0.7
+    }
+  ],
+  "handle": {
+    "row": 1,
+    "param": "amount",
+    "depth": 27.0
+  },
+  "shake": {
+    "row": 1,
+    "param": "mix",
+    "depth": 0.4
+  },
+  "lfo": {
+    "row": 2,
+    "param": "cutoff",
+    "depth": 0.08,
+    "shape": "random",
+    "speed": 3.0,
+    "phase": 0
+  }
+}

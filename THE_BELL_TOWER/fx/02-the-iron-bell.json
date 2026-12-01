@@ -1,0 +1,55 @@
+{
+  "pos": 1,
+  "name": "THE IRON BELL",
+  "comment": "faint ring-mod partials -> spring metal -> long cross-fed echo -> tower reverb. handle lets the echoes ring on and on like a struck bell. shake = the spring clangs into the echoes for a metallic burst. lfo = slow beating between partials, the warble of a real bell",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "RING",
+      "frequency": 420.0,
+      "mix": 0.15
+    },
+    {
+      "effect": "SPRING",
+      "spring-mix": 0.3,
+      "highpass-cutoff": 0.35
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.6,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.15,
+      "wet-level": 0.5,
+      "dry-level": 1.0,
+      "echo": 0.45,
+      "cross-feed": 0.5,
+      "balance": 0.5
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 1.0,
+      "wet-level": 0.3,
+      "time": 0.75
+    }
+  ],
+  "handle": {
+    "row": 3,
+    "param": "echo",
+    "depth": 0.4
+  },
+  "shake": {
+    "row": 2,
+    "param": "spring-mix",
+    "depth": 0.6
+  },
+  "lfo": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 15.0,
+    "shape": "sine",
+    "speed": 0.2,
+    "phase": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "pos": 0,
+  "name": "CATHEDRAL OF ASH",
+  "comment": "sample in -> rumble cut -> vast stone reverb -> dark lowpass. handle pulls your dry voice away until you are a figure at the far end of the nave. shake = a wave of ambience floods the hall. lfo = fog slowly breathing in the high end",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.04
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 0.9,
+      "wet-level": 0.45,
+      "time": 0.9
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.55
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "dry-level",
+    "depth": -0.55
+  },
+  "shake": {
+    "row": 2,
+    "param": "wet-level",
+    "depth": 0.4
+  },
+  "lfo": {
+    "row": 3,
+    "param": "cutoff",
+    "depth": 0.06,
+    "shape": "sine",
+    "speed": 0.15,
+    "phase": 0
+  }
+}

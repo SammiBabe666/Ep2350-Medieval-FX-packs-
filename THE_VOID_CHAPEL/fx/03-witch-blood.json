@@ -1,0 +1,49 @@
+{
+  "pos": 2,
+  "name": "WITCH BLOOD",
+  "comment": "slowed-down double -> samples join -> 30 Hz ring growl -> drive -> chopped lowpass. handle pours in the ring-mod gore. shake = the ring jumps up into an electronic shriek (louder the further the handle is pushed). lfo = square-wave filter chop",
+  "list": [
+    {
+      "effect": "HARMONY",
+      "pitch": 0.6,
+      "dry-level": 0.25
+    },
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "RING",
+      "frequency": 30.0,
+      "mix": 0.15
+    },
+    {
+      "effect": "DIST",
+      "amount": 9.0,
+      "lowpass-cutoff": 0.42,
+      "highpass-cutoff": 0.12,
+      "mix": 0.5
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.55
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "mix",
+    "depth": 0.6
+  },
+  "shake": {
+    "row": 2,
+    "param": "frequency",
+    "depth": 900.0
+  },
+  "lfo": {
+    "row": 4,
+    "param": "cutoff",
+    "depth": 0.18,
+    "shape": "square",
+    "speed": 4.0,
+    "phase": 0
+  }
+}

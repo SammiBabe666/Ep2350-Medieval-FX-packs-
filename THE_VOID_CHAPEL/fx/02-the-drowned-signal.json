@@ -1,0 +1,49 @@
+{
+  "pos": 1,
+  "name": "THE DROWNED SIGNAL",
+  "comment": "samples in -> underwater lowpass -> long dark wobbling echo -> reverb. handle raises feedback so each word takes longer to sink. shake = the delay time collapses, warping the echoes into an unstable smear. lfo = slow tape wow on the echo",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.4
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.95,
+      "lowpass-cutoff": 0.3,
+      "highpass-cutoff": 0.1,
+      "wet-level": 0.55,
+      "dry-level": 1.0,
+      "echo": 0.45,
+      "cross-feed": 0.75,
+      "balance": 0.5
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 1.0,
+      "wet-level": 0.35,
+      "time": 0.8
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "echo",
+    "depth": 0.43
+  },
+  "shake": {
+    "row": 2,
+    "param": "time",
+    "depth": -0.5
+  },
+  "lfo": {
+    "row": 2,
+    "param": "time",
+    "depth": 0.03,
+    "shape": "sine",
+    "speed": 0.4,
+    "phase": 0
+  }
+}
