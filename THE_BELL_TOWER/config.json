@@ -79,11 +79,6 @@
           "mix": 0.15
         },
         {
-          "effect": "SPRING",
-          "spring-mix": 0.3,
-          "highpass-cutoff": 0.35
-        },
-        {
           "effect": "DELAY",
           "time": 0.6,
           "lowpass-cutoff": 0.5,
@@ -98,16 +93,18 @@
           "effect": "REVERB",
           "dry-level": 1.0,
           "wet-level": 0.3,
-          "time": 0.75
+          "time": 0.75,
+          "spring-mix": 0.3,
+          "highpass-cutoff": 0.35
         }
       ],
       "handle": {
-        "row": 3,
+        "row": 2,
         "param": "echo",
         "depth": 0.3
       },
       "shake": {
-        "row": 2,
+        "row": 3,
         "param": "spring-mix",
         "depth": 0.6
       },

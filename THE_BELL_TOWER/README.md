@@ -13,10 +13,10 @@ A huge, dark, sacred hall. The highpass clears handling rumble, the reverb is lo
 - **Use it for:** spoken word, slow sung lines, and ringing the bell (sample 1) under a sustained note.
 
 ### Slot 2: The Iron Bell
-`SAMPLE → RING → SPRING → DELAY → REVERB`
-A bell ringing through a tower. A faint 420 Hz ring mod (mix 0.15) adds inharmonic, bell‑like partials. The spring adds metal, a long cross‑fed delay carries it around the stone, and reverb adds the tower.
+`SAMPLE → RING → DELAY → REVERB`
+A bell ringing through a tower. A faint 420 Hz ring mod (mix 0.15) adds inharmonic, bell‑like partials. A long cross‑fed delay carries it around the stone, and a reverb with spring metal adds the tower.
 - **Handle:** delay feedback goes from 0.34 to 0.64, so each word rings on like a struck bell.
-- **Shake:** spring mix goes from 0.3 to 0.9, a metallic clang thrown into the echoes.
+- **Shake:** the reverb's spring mix goes from 0.3 to 0.9, a metallic clang in the tower.
 - **LFO:** a slow sine moves the ring frequency ±15 Hz, which mimics the beating warble of a real bell.
 - **Use it for:** single words, then let go. Toll sample 1 through it and push the handle.
 
