@@ -15,7 +15,7 @@ An intimate, radio‑thin voice in a dark room. The highpass and lowpass make a 
 ### Slot 2: The Drowned Signal
 `SAMPLE → LOWPASS → DELAY → REVERB`
 Underwater lowpass, then a long, dark, cross‑fed echo with slow tape wow, so the voice sinks into the void.
-- **Handle:** echo feedback goes from 0.45 to 0.88, so words take longer and longer to drown.
+- **Handle:** echo feedback goes from 0.33 to 0.64, so words take longer and longer to drown.
 - **Shake:** delay time drops from 0.95 to 0.45. The echoes warp and smear into an unstable wash, then snap back.
 - **LFO:** a slow sine (0.4) moves the delay time ±0.03, giving witch‑house tape wobble.
 - **Use it for:** short phrases left to decay. The drone (sample 1) through this sounds like a sunken choir.
@@ -33,7 +33,7 @@ A slowed, demonic double (HARMONY 0.6, mostly replacing your dry voice), a 30 Hz
 `SAMPLE → SSB → RING → DELAY → REVERB`
 The most experimental preset. A frequency shifter breaks harmonic relationships, a ring mod wanders at random, a tiny cross‑fed delay adds metallic resonance, and an endless reverb follows.
 - **Handle:** SSB shift goes from −40 to −440 Hz, dragging everything down through inharmonic space until it stops sounding like a voice.
-- **Shake:** the short delay's feedback goes from 0.5 to 0.88, a resonant howl that rises and falls back.
+- **Shake:** the short delay's feedback goes from 0.36 to 0.64, a resonant howl that rises and falls back.
 - **LFO:** random (2.0) moves the ring frequency between 30 and 190 Hz, so the entity never settles.
 - **Use it for:** single words and breaths. Fire sample 4 (deep boom) here and push the handle to drag it down into a sub‑bass rumble from below.
 

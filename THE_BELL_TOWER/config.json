@@ -90,8 +90,8 @@
           "highpass-cutoff": 0.15,
           "wet-level": 0.5,
           "dry-level": 1.0,
-          "echo": 0.45,
-          "cross-feed": 0.5,
+          "echo": 0.34,
+          "cross-feed": 0.15,
           "balance": 0.5
         },
         {
@@ -104,7 +104,7 @@
       "handle": {
         "row": 3,
         "param": "echo",
-        "depth": 0.4
+        "depth": 0.3
       },
       "shake": {
         "row": 2,
@@ -141,7 +141,7 @@
           "effect": "REVERB",
           "dry-level": 0.7,
           "wet-level": 0.6,
-          "time": 0.92
+          "time": 0.9
         }
       ],
       "handle": {
