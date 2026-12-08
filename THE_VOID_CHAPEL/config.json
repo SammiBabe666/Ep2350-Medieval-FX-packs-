@@ -91,7 +91,7 @@
           "highpass-cutoff": 0.1,
           "wet-level": 0.55,
           "dry-level": 1.0,
-          "echo": 0.33,
+          "echo": 0.3,
           "cross-feed": 0.15,
           "balance": 0.5
         },
@@ -99,13 +99,13 @@
           "effect": "REVERB",
           "dry-level": 1.0,
           "wet-level": 0.35,
-          "time": 0.8
+          "time": 0.75
         }
       ],
       "handle": {
         "row": 2,
         "param": "echo",
-        "depth": 0.31
+        "depth": 0.29
       },
       "shake": {
         "row": 2,
@@ -194,7 +194,7 @@
           "highpass-cutoff": 0.2,
           "wet-level": 0.45,
           "dry-level": 1.0,
-          "echo": 0.36,
+          "echo": 0.33,
           "cross-feed": 0.15,
           "balance": 0.5
         },
@@ -202,7 +202,7 @@
           "effect": "REVERB",
           "dry-level": 0.8,
           "wet-level": 0.5,
-          "time": 0.9
+          "time": 0.75
         }
       ],
       "handle": {
@@ -213,7 +213,7 @@
       "shake": {
         "row": 3,
         "param": "echo",
-        "depth": 0.28
+        "depth": 0.26
       },
       "lfo": {
         "row": 2,

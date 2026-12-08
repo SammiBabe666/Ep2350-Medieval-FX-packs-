@@ -13,8 +13,8 @@
     {
       "effect": "REVERB",
       "dry-level": 0.9,
-      "wet-level": 0.45,
-      "time": 0.9
+      "wet-level": 0.31,
+      "time": 0.75
     },
     {
       "effect": "LOWPASS",
@@ -29,7 +29,7 @@
   "shake": {
     "row": 2,
     "param": "wet-level",
-    "depth": 0.4
+    "depth": 0.28
   },
   "lfo": {
     "row": 3,

@@ -6,7 +6,7 @@
 
 ### Slot 1: Cathedral of Ash
 `SAMPLE → HIGHPASS → REVERB → LOWPASS`
-A huge, dark, sacred hall. The highpass clears handling rumble, the reverb is long (time 0.9), and the lowpass after it keeps the tail dark and distant.
+A huge, dark, sacred hall. The highpass clears handling rumble, the reverb is long (time 0.75), and the lowpass after it keeps the tail dark and distant.
 - **Handle:** reverb dry level goes from 0.9 to 0.35. Pushing it doesn't add reverb so much as move *you* away, until you're a figure at the far end of the nave.
 - **Shake:** reverb wet level goes from 0.45 to 0.85, a wave of ambience that floods the hall and then settles.
 - **LFO:** a slow sine (0.15) moves the lowpass ±0.06, so the fog subtly breathes.

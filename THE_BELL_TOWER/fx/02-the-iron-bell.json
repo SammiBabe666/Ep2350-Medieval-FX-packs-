@@ -18,7 +18,7 @@
       "highpass-cutoff": 0.15,
       "wet-level": 0.5,
       "dry-level": 1.0,
-      "echo": 0.34,
+      "echo": 0.31,
       "cross-feed": 0.15,
       "balance": 0.5
     },
@@ -34,7 +34,7 @@
   "handle": {
     "row": 2,
     "param": "echo",
-    "depth": 0.3
+    "depth": 0.28
   },
   "shake": {
     "row": 3,
