@@ -159,7 +159,7 @@
     {
       "pos": 3,
       "name": "THE TORTURE CHAMBER",
-      "comment": "rumble cut -> drive -> nasal stone-room resonance -> samples -> small cell reverb. handle tightens the screws (more drive). shake = distortion goes fully wet for a burst of destruction. lfo = the resonance drifting at random, like something moving in the dark",
+      "comment": "rumble cut -> drive -> stone-room resonance -> samples -> cell reverb. handle tightens the screws (more drive). shake = distortion floods in for a burst of destruction. lfo = the resonance slowly drifting, like something breathing in the dark",
       "list": [
         {
           "effect": "HIGHPASS",
@@ -167,16 +167,16 @@
         },
         {
           "effect": "DIST",
-          "amount": 8.0,
-          "lowpass-cutoff": 0.45,
+          "amount": 5.0,
+          "lowpass-cutoff": 0.4,
           "highpass-cutoff": 0.1,
-          "mix": 0.5
+          "mix": 0.4
         },
         {
           "effect": "EQUALISER",
           "CUTOFF": 0.3,
-          "Q": 0.7,
-          "GAIN": 0.3
+          "Q": 0.4,
+          "GAIN": 0.15
         },
         {
           "effect": "SAMPLE"
@@ -184,14 +184,14 @@
         {
           "effect": "REVERB",
           "dry-level": 0.9,
-          "wet-level": 0.35,
-          "time": 0.55
+          "wet-level": 0.4,
+          "time": 0.6
         }
       ],
       "handle": {
         "row": 1,
         "param": "amount",
-        "depth": 24.0
+        "depth": 20.0
       },
       "shake": {
         "row": 1,
@@ -201,9 +201,9 @@
       "lfo": {
         "row": 2,
         "param": "CUTOFF",
-        "depth": 0.1,
-        "shape": "random",
-        "speed": 1.5,
+        "depth": 0.06,
+        "shape": "sine",
+        "speed": 0.3,
         "phase": 0
       }
     }

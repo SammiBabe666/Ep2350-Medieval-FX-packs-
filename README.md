@@ -34,7 +34,7 @@ If the mic won't start after a bad edit, hold the **white and grey buttons** whi
 | Bell Tower | 1 | Cathedral of Ash | Your voice walks away into the nave | A wave of extra reverb |
 | Bell Tower | 2 | The Iron Bell | Echoes ring longer | Spring clang into the echoes |
 | Bell Tower | 3 | The Choir Beneath | Your own voice fades, the low chant stays | The chant lurches up to a fourth (organum) |
-| Bell Tower | 4 | The Torture Chamber | More drive | Distortion goes fully wet |
+| Bell Tower | 4 | The Torture Chamber | More drive | Distortion floods in |
 | Void Chapel | 1 | The Static Oracle | Clean whisper → blown‑out transmission | Distortion snaps fully wet |
 | Void Chapel | 2 | The Drowned Signal | More echo feedback | Delay time collapses, warping the echoes |
 | Void Chapel | 3 | Witch Blood | Ring‑mod growl pours in | Ring jumps to an electronic shriek |

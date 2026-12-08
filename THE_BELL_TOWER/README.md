@@ -30,10 +30,10 @@ A pitched-down double of your voice an octave below (HARMONY pitch 0.5), muffled
 
 ### Slot 4: The Torture Chamber
 `HIGHPASS → DIST → EQUALISER → SAMPLE → REVERB`
-Drive into a nasal, resonant peak (the stone cell) and then a short, tight room. Named after the EP–1320's own Torture Chamber reverb.
-- **Handle:** distortion amount goes from 8 to 32 (out of 40). The screws tighten.
-- **Shake:** distortion mix goes from 0.5 to 1.0, a burst of total destruction.
-- **LFO:** random (1.5) moves the EQ resonance ±0.1, as if something is shifting in the dark.
+Drive into a wide, dark resonance (the stone cell) and then a small stone room. Named after the EP–1320's own Torture Chamber reverb.
+- **Handle:** distortion amount goes from 5 to 25 (out of 40). The screws tighten.
+- **Shake:** distortion mix goes from 0.4 to 0.9, a burst of destruction.
+- **LFO:** a slow sine (0.3) moves the EQ resonance ±0.06, as if something is breathing in the dark.
 - **Use it for:** growls, threats and shouts. Fire sample 4 (chain hit) on the beat.
 - **Level:** this is the loudest preset at full handle plus shake. Set your volume here first.
 
