@@ -21,8 +21,8 @@ A bell ringing through a tower. A faint 420 Hz ring mod (mix 0.15) adds inharmon
 - **Use it for:** single words, then let go. Toll sample 1 through it and push the handle.
 
 ### Slot 3: The Choir Beneath
-`HARMONY → LOWPASS → SAMPLE → REVERB`
-A pitched-down double of your voice an octave below (HARMONY pitch 0.5), muffled through the floor, in a long chapel reverb.
+`HIGHPASS → HARMONY → LOWPASS → SAMPLE → REVERB`
+A pitched-down double of your voice an octave below (HARMONY pitch 0.5), muffled through the floor, in a chapel reverb. A gentle rumble cut at the front keeps the low chant from building up and feeding back.
 - **Handle:** your dry voice goes from 0.75 to 0.15. You start recognizable with a shadow underneath, and end as only the low, spectral chant.
 - **Shake:** harmony pitch goes from 0.5 to 0.75, so the choir lurches from an octave down to a fourth down, like parallel medieval organum.
 - **No LFO.** HARMONY pitch already sits at its 0.5 minimum, so it can't swing lower, and the chant reads better steady.

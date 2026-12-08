@@ -1,8 +1,12 @@
 {
   "pos": 2,
   "name": "THE CHOIR BENEATH",
-  "comment": "an octave-down monk under your voice -> muffled by stone -> samples join -> long chapel reverb. handle fades your own voice out until only the low chant and its echo remain. shake = the choir lurches up to a fourth below, like medieval organum",
+  "comment": "rumble cut -> an octave-down monk under your voice -> muffled by stone -> samples join -> chapel reverb. handle fades your own voice out until only the low chant remains. shake = the choir lurches up to a fourth below, like medieval organum",
   "list": [
+    {
+      "effect": "HIGHPASS",
+      "cutoff": 0.06
+    },
     {
       "effect": "HARMONY",
       "pitch": 0.5,
@@ -17,18 +21,18 @@
     },
     {
       "effect": "REVERB",
-      "dry-level": 0.7,
-      "wet-level": 0.6,
-      "time": 0.9
+      "dry-level": 0.8,
+      "wet-level": 0.4,
+      "time": 0.65
     }
   ],
   "handle": {
-    "row": 0,
+    "row": 1,
     "param": "dry-level",
     "depth": -0.6
   },
   "shake": {
-    "row": 0,
+    "row": 1,
     "param": "pitch",
     "depth": 0.25
   }
