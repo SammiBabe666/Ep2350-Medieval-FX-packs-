@@ -113,3 +113,7 @@ No Teenage Engineering sounds are distributed in this repository or its download
 The effect presets (`config.json`, `effects-only/config.json`) and documentation are © 2026 Nola Drift under CC BY 4.0, and the tools are MIT: see [LICENSE](LICENSE). Compatibility and trademark notes: [IP_AND_COMPATIBILITY.md](IP_AND_COMPATIBILITY.md).
 
 *Independent community‑developed project. Not affiliated with, endorsed by, sponsored by, or officially connected to Teenage Engineering AB. Teenage Engineering, EP–2350 and EP–1320 are trademarks of their owner, named only to describe compatibility.*
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
