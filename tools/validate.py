@@ -10,7 +10,8 @@ RANGES = {  # effect -> {param: (min, max)}  (from teenage.engineering/guides/ep
     "LOWPASS": {"cutoff": (0, 1)},
     "HIGHPASS": {"cutoff": (0, 1)},
     "SAMPLE": {"speed": (0, 4), "pitch": (-24, 24), "level": (0, 1), "balance": (0, 1)},
-    "REVERB": {"dry-level": (0, 1), "wet-level": (0, 1), "time": (0, 1)},
+    "REVERB": {"dry-level": (0, 1), "wet-level": (0, 1), "time": (0, 1),
+               "spring-mix": (0, 1), "highpass-cutoff": (0, 1)},  # as the hub's ND FX Maker validator
     "SPRING": {"spring-mix": (0, 1), "highpass-cutoff": (0, 1)},
     "RING": {"frequency": (0, 20000), "mix": (0, 1)},
     "SSB": {"frequency": (-20000, 20000)},
@@ -21,9 +22,18 @@ SHAPES = {"sine", "square", "sawtooth", "random"}
 FEEDBACK_CAP = 0.9  # safety guideline (not a hardware limit): warn above this
 
 errors, notes, warnings = [], [], []
+if len(sys.argv) != 2:
+    sys.exit("usage: python3 tools/validate.py PACK/config.json")
 path = sys.argv[1]
-d = json.load(open(path))  # strict JSON parse
+try:
+    with open(path, encoding="utf-8") as f:
+        d = json.load(f)  # strict JSON parse
+except (OSError, ValueError) as e:
+    sys.exit(f"{path}: cannot read as JSON: {e}")
+if not isinstance(d, dict) or not isinstance(d.get("presets"), list):
+    sys.exit(f"{path}: expected an object with a presets list")
 pack = os.path.dirname(path)
+missing_samples = []
 
 for k in d:
     if k not in ("name", "samples", "presets"):
@@ -36,7 +46,7 @@ for s in d.get("samples", []):
         errors.append(f"sample {s}: pos must be 0-3")
     f = os.path.join(pack, s["file"])
     if not os.path.exists(f):
-        errors.append(f"missing {s['file']}")
+        missing_samples.append(s["file"])  # bring-your-own: built from your EP-1320 (tools/make_samples.py)
     else:
         with wave.open(f) as w:
             notes.append(f"{s['file']}: {w.getnchannels()}ch {w.getsampwidth()*8}-bit {w.getframerate()} Hz "
@@ -45,7 +55,12 @@ for s in d.get("samples", []):
                 errors.append(f"{s['file']}: unsupported format")
 if len({s["pos"] for s in d.get("samples", [])}) != len(d.get("samples", [])):
     errors.append("duplicate sample pos")
-total = sum(os.path.getsize(os.path.join(pack, s["file"])) for s in d.get("samples", []))
+total = sum(os.path.getsize(os.path.join(pack, s["file"])) for s in d.get("samples", [])
+            if os.path.exists(os.path.join(pack, s["file"])))
+if missing_samples:
+    warnings.append(f"not built yet: {', '.join(missing_samples)}. Make them from your own EP-1320 sounds "
+                    "(tools/make_samples.py or the guide's sample builder) before copying this config to the mic, "
+                    "or use effects-only/config.json")
 notes.append(f"sample storage {total/1024:.0f} KB of ~1024 KB")
 if total > 1_000_000:
     errors.append("samples exceed ~1 MB")
@@ -62,8 +77,10 @@ for p in d["presets"]:
     for e in ONCE:
         if names.count(e) > 1:
             errors.append(f"{tag}: {e} used more than once")
-    if "SAMPLE" not in names:
+    if "SAMPLE" not in names and d.get("samples"):
         errors.append(f"{tag}: no SAMPLE row - samples would be silent")
+    if "SAMPLE" in names and not d.get("samples"):
+        warnings.append(f"{tag}: SAMPLE row but no samples block")
     for e in lst:
         for k, v in e.items():
             if k == "effect":

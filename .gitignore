@@ -1,0 +1,5 @@
+# EP-1320 sounds belong to Teenage Engineering: build them locally with tools/make_samples.py, never commit them
+THE_BELL_TOWER/*.wav
+THE_VOID_CHAPEL/*.wav
+*-with-your-samples.zip
+__pycache__/

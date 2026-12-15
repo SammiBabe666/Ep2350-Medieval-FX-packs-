@@ -37,11 +37,11 @@ The most experimental preset. A frequency shifter breaks harmonic relationships,
 - **LFO:** random (2.0) moves the ring frequency between 30 and 190 Hz, so the entity never settles.
 - **Use it for:** single words and breaths. Fire sample 4 (deep boom) here and push the handle to drag it down into a sub‑bass rumble from below.
 
-## Samples (from the EP–1320)
+## Samples (bring your own, from your EP–1320)
 
-*I do not own these sounds. They're from the Teenage Engineering EP–1320, and all rights belong to Teenage Engineering. They're shared here for non‑commercial use only.*
+*The sounds below are Teenage Engineering's EP–1320 Medieval factory sounds, so they are not included. Build `1.wav`–`4.wav` from your own EP–1320 with the [sample builder](https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/#builder) or `python3 tools/make_samples.py "<your EP-1320 folder>"`, and keep them for your own use. No EP–1320? Copy `effects-only/config.json` instead of `config.json`.*
 
-All are mono, 16‑bit, 32 kHz, with peaks normalized to −3 dBFS. The four total **748 KB**.
+Once built they are mono, 16‑bit, 32 kHz, with peaks normalized to −3 dBFS.
 
 | Slot | File | Source | Length | Mode | Role |
 |---|---|---|---|---|---|

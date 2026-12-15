@@ -37,11 +37,11 @@ Drive into a wide, dark resonance (the stone cell) and then a small stone room. 
 - **Use it for:** growls, threats and shouts. Fire sample 4 (chain hit) on the beat.
 - **Level:** this is the loudest preset at full handle plus shake. Set your volume here first.
 
-## Samples (from the EP–1320)
+## Samples (bring your own, from your EP–1320)
 
-*I do not own these sounds. They're from the Teenage Engineering EP–1320, and all rights belong to Teenage Engineering. They're shared here for non‑commercial use only.*
+*The sounds below are Teenage Engineering's EP–1320 Medieval factory sounds, so they are not included. Build `1.wav`–`4.wav` from your own EP–1320 with the [sample builder](https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/#builder) or `python3 tools/make_samples.py "<your EP-1320 folder>"`, and keep them for your own use. No EP–1320? Copy `effects-only/config.json` instead of `config.json`.*
 
-All are mono, 16‑bit, 32 kHz, with peaks normalized to −3 dBFS. The four total **821 KB**.
+Once built they are mono, 16‑bit, 32 kHz, with peaks normalized to −3 dBFS.
 
 | Slot | File | Source | Length | Mode | Role |
 |---|---|---|---|---|---|

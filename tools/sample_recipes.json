@@ -1,0 +1,18 @@
+{
+  "about": "How each pack's 1.wav-4.wav is cut from the EP-1320 Medieval's own sounds. The sounds are Teenage Engineering's and are NOT in this repository: build them from your own EP-1320 exports with tools/make_samples.py or the sample builder on the guide page. Times are in seconds; end null means to the end of the sound.",
+  "format": { "rate": 32000, "bits": 16, "channels": 1, "peak_dbfs": -3, "fade_in": 0.003, "fade_out": 0.03, "loop_crossfade": 0.35, "pack_limit_bytes": 1000000 },
+  "packs": {
+    "THE_BELL_TOWER": [
+      { "slot": "1.wav", "num": 155, "name": "HELL BELL", "start": 0, "end": null, "playmode": "oneshot" },
+      { "slot": "2.wav", "num": 117, "name": "HURDY GURDY", "start": 0, "end": null, "playmode": "startstop" },
+      { "slot": "3.wav", "num": 70, "name": "PIPE DRONE", "start": 0.2, "end": 5.2, "playmode": "startstop" },
+      { "slot": "4.wav", "num": 43, "name": "CHAIN HIT", "start": 0, "end": null, "playmode": "oneshot" }
+    ],
+    "THE_VOID_CHAPEL": [
+      { "slot": "1.wav", "num": 152, "name": "DRONE B", "start": 0.1, "end": 3.4, "playmode": "startstop" },
+      { "slot": "2.wav", "num": 207, "name": "VVITCH", "start": 0, "end": 2.65, "playmode": "hold" },
+      { "slot": "3.wav", "num": 208, "name": "WITCH LAUGHTER", "start": 0, "end": null, "playmode": "oneshot" },
+      { "slot": "4.wav", "num": 58, "name": "DEEP TOM C", "start": 0, "end": null, "playmode": "oneshot" }
+    ]
+  }
+}
